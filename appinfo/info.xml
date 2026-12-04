@@ -32,7 +32,7 @@ Chat Archive is not a WhatsApp client. It does not send messages. An administrat
 A working Nextcloud background job (cron). On the phone: WhatsApp with end-to-end encrypted backup and a 64-digit key, and the Nextcloud mobile app with auto upload.
 
 The [user guide](https://github.com/amsys/chat_archive/blob/main/docs/USER-GUIDE.md) gives each step. This is a beta release.]]></description>
-    <version>0.2.2</version>
+    <version>0.2.3</version>
     <licence>AGPL-3.0-or-later</licence>
     <author>Martin</author>
     <namespace>ChatArchive</namespace>

@@ -1,6 +1,6 @@
 {
   "name": "chat_archive",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "private": true,
   "type": "module",
   "scripts": {
@@ -10,6 +10,17 @@
     "lint": "eslint . && node scripts/l10n.mjs --check",
     "lint:fix": "eslint . --fix",
     "test": "./tests/run.sh"
+  },
+  "overrides": {
+    "@microsoft/api-extractor": {
+      "minimatch": "^11.0.10"
+    },
+    "@vue/language-core": {
+      "minimatch": "^11.0.10"
+    },
+    "webdav": {
+      "minimatch": "^11.0.10"
+    }
   },
   "dependencies": {
     "@nextcloud/auth": "^2.5.0",

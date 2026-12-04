@@ -11,6 +11,18 @@ are the date of the release that contains them.
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-04
+
+### Security
+
+- Update the JavaScript libraries that the app ships in its browser bundle.
+  DOMPurify goes from 3.4.14 to 3.5.1, which fixes its cross-site scripting
+  advisories. The update also brings @nextcloud/files 4.1.1,
+  @nextcloud/router 3.2.0 and webdav 5.11.0.
+- Update the build tools (vite, eslint and their dependencies) to fix the
+  advisories that `npm audit` reports for them. `npm audit --omit=dev`
+  now reports no advisory.
+
 ## [0.2.2] - 2026-11-27
 
 ### Added
